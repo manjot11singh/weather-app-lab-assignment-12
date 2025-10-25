@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App - Experiment 12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Weather Application 🌦️</h2>
+
+        <!-- Input field -->
+        <input type="text" id="city-input" placeholder="Enter city name">
+        <button id="search-btn">Search</button>
+
+        <!-- Current weather display -->
+        <div id="weather-result" class="weather-info">
+            <h3 id="city-name"></h3>
+            <p id="temperature"></p>
+            <p id="weather-description"></p>
+            <p id="humidity"></p>
+            <p id="wind-speed"></p>
+        </div>
+
+        <!-- 3-Day Weather Forecast -->
+        <div class="forecast">
+            <h2>3-Day Weather Forecast</h2>
+            <div id="forecast-days" class="forecast-days"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
